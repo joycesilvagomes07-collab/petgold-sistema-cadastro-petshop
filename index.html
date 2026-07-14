@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PetGold - Cadastro</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🐾 PetGold</h1>
+        <p>Sistema de Cadastro de Clientes e Pets</p>
+    </header>
+
+
+    <main class="container">
+
+        <section class="card">
+
+            <h2>📋 Cadastrar Cliente</h2>
+
+            <div class="formulario">
+
+                <input type="text" id="cliente" placeholder="Nome do tutor">
+
+                <input type="text" id="pet" placeholder="Nome do pet">
+
+                <select id="especie">
+                    <option value="">Escolha a espécie</option>
+                    <option>Cachorro</option>
+                    <option>Gato</option>
+                    <option>Outro</option>
+                </select>
+
+                <input type="text" id="raca" placeholder="Raça">
+
+                <input type="number" id="idade" placeholder="Idade do pet">
+
+                <input type="tel" id="telefone" placeholder="Telefone">
+
+
+                <button onclick="cadastrarPet()">
+                    Cadastrar
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <section class="card">
+
+            <h2>🐶 Clientes cadastrados</h2>
+
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Tutor</th>
+                        <th>Pet</th>
+                        <th>Espécie</th>
+                        <th>Raça</th>
+                        <th>Idade</th>
+                        <th>Telefone</th>
+                        <th>Ação</th>
+                    </tr>
+                </thead>
+
+
+                <tbody id="listaClientes">
+
+                </tbody>
+
+
+            </table>
+
+        </section>
+
+
+    </main>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
